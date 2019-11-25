@@ -17,3 +17,5 @@ Sigvaldi:
 Yngvi:
 
 25.11.19: Setti upp Git verkefnið og kom öllum meðlimum í verkefnið.
+
+Vann að notkunartilvikunum með Marteini til ~14:00 og vann síðann einn í þeim þar til lagt var af stað heim kl.
