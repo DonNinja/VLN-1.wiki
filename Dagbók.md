@@ -1,5 +1,9 @@
 Þetta er Dagbókin okkar.
 
+Sameiginlegt:
+
+25.11.19: Við skiptum verkefnum á milli okkar: Sigvaldi á Stöðurit, Andrés Daníel á Klasaritið, Andrés á Notendahópagreining, Marteinn og Yngvi á Notkunartilvik
+
 Andrés Daníel:
 
 Andrés:
