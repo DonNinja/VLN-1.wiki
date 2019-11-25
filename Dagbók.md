@@ -6,7 +6,7 @@ Andrés:
 
 Marteinn:
 
-Sigvaldi: Kæra dagbók, í dag sá ég Martein. Augun í honum skínu eins og tunglið á heiðbjartri nóttu. 
+Sigvaldi: 
 
 Yngvi:
 
