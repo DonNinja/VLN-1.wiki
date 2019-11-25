@@ -6,9 +6,9 @@ Sameiginlegt:
 Andrés Daníel gerði klasarit, Marteinn og Yngvi gerðu notkunartilvik Andrés gerði notendahópagreiningu 
 og Sigvaldi gerði stöðurit. 
 
-Andrés Daníel:
-
 Andrés:
+
+Andrés Daníel:
 
 Marteinn:
 
