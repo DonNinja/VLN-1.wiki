@@ -34,7 +34,7 @@ Vorum mættir kl. 9:00 í fund, settum markmið að klára stöðu- og klasariti
 *Text goes here*
 
 ### Andrés Daníel
-*Text goes here*
+hélt áfram með klasarit og breyti því með þriggja laga hönnun í huga fór heim um 15:00
 
 ### Marteinn
 *Text goes here*
