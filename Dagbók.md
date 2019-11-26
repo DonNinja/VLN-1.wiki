@@ -14,7 +14,7 @@ Andrés Daníel:
 Marteinn:
 25.11.19: Vann að notkunartilvikum með yngva til c.a 14:00 og fór heim um 15:00. 
 
-Sigvaldi: 
+Sigvaldi: Var að vinna í stöðuritum. Var til c.a. 15:30
 
 Yngvi:
 
