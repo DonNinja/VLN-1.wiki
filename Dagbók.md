@@ -4,7 +4,9 @@ Sameiginlegt:
 
 25.11.19: Notkunartilvik, klasarit, stöðurit, og notendahópagreining var skipt á milli hópmeðlima 
 Andrés Daníel gerði klasarit, Marteinn og Yngvi gerðu notkunartilvik Andrés gerði notendahópagreiningu 
-og Sigvaldi gerði stöðurit. 
+og Sigvaldi gerði stöðurit.
+
+26.11.19: Vorum mættir kl. 9:00
 
 Andrés:
 
