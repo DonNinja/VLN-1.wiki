@@ -23,7 +23,7 @@ Var að vinna í stöðuritum. Var til c.a. 15:30
 Setti upp Git verkefnið og kom öllum meðlimum í verkefnið.
 Vann að notkunartilvikunum með Marteini til ~14:00 og vann síðann einn í þeim þar til lagt var af stað heim kl.16:00
 
---------------------------------------------------------------------------------------------------------------------------
+***
 
 ## 26.11.19
 
@@ -47,7 +47,7 @@ Vorum mættir kl. 9:00 í fund, settum markmið að klára stöðu- og klasariti
 
 # **Template (copy & paste fyrir hvern nýjan dag)**
 
---------------------------------------------------------------------------------------------------------------------------
+***
 
 ## Date
 
@@ -68,4 +68,3 @@ Vorum mættir kl. 9:00 í fund, settum markmið að klára stöðu- og klasariti
 
 ### Yngvi
 *Text goes here*
-***
