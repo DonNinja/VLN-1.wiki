@@ -2,13 +2,12 @@
 
 Sameiginlegt:
 
-25.11.19: Notkunartilvik, klasarit, stöðurit, og notendahópagreining var skipt á milli hópmeðlima 
+25.11.19: Mættir kl.9. Notkunartilvik, klasarit, stöðurit, og notendahópagreining var skipt á milli hópmeðlima 
 Andrés Daníel gerði klasarit, Marteinn og Yngvi gerðu notkunartilvik Andrés gerði notendahópagreiningu 
 og Sigvaldi gerði stöðurit.
 
-26.11.19: Vorum mættir kl. 9:00
 
-Andrés:
+Andrés: Tók fyrir notendahópagreiningu og fór heim um 15:00
 
 Andrés Daníel:
 
@@ -22,3 +21,6 @@ Yngvi:
 25.11.19: Setti upp Git verkefnið og kom öllum meðlimum í verkefnið.
 
 Vann að notkunartilvikunum með Marteini til ~14:00 og vann síðann einn í þeim þar til lagt var af stað heim kl.16:00
+
+----
+26.11.19: Vorum mættir kl. 9:00
