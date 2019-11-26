@@ -43,7 +43,7 @@ hélt áfram með klasarit og breyti því með þriggja laga hönnun í huga f�
 *Text goes here*
 
 ### Yngvi
-*Text goes here*
+Hélt áfram með notkunartilvikin, fór síðan í að gera wireframe þangað til farið var heim ~16:45, en hélt áfram með það þegar hann kom heim.
 
 # **Template (copy & paste fyrir hvern nýjan dag)**
 
