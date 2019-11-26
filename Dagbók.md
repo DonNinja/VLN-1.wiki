@@ -26,4 +26,4 @@ Vann að notkunartilvikunum með Marteini til ~14:00 og vann síðann einn í þ
 
 ## 26.11.19
 
-Vorum mættir kl. 9:00 í fund, settum markmið að klára stöðu- og klasaritið í dag.
+Vorum mættir kl. 9:00 í fund, settum markmið að klára stöðu- og klasaritið í dag og ef tími gefst að byrja að vinna í kröfulista til viðmóts.
