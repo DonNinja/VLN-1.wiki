@@ -2,23 +2,24 @@
 
 ## 25.11.19
 
-Sameiginlegt:
+### Sameiginlegt
 Mættir kl.9. Notkunartilvik, klasarit, stöðurit, og notendahópagreining var skipt á milli hópmeðlima 
 Andrés Daníel gerði klasarit, Marteinn og Yngvi gerðu notkunartilvik Andrés gerði notendahópagreiningu 
 og Sigvaldi gerði stöðurit.
 
-Andrés: 
+### Andrés
 Tók fyrir notendahópagreiningu og fór heim um 15:00
 
-Andrés Daníel: byrjaði á klasaritinu fór heim um 15:00, vann örlítið í klasariti eftir að ég kom heim
+### Andrés Daníel
+Byrjaði á klasaritinu fór heim um 15:00, vann örlítið í klasariti eftir að ég kom heim
 
-Marteinn:
+### Marteinn
 Vann að notkunartilvikum með yngva til c.a 14:00 og fór heim um 15:00. 
 
-Sigvaldi: 
+### Sigvaldi
 Var að vinna í stöðuritum. Var til c.a. 15:30
 
-Yngvi:
+### Yngvi
 Setti upp Git verkefnið og kom öllum meðlimum í verkefnið.
 Vann að notkunartilvikunum með Marteini til ~14:00 og vann síðann einn í þeim þar til lagt var af stað heim kl.16:00
 
@@ -26,4 +27,50 @@ Vann að notkunartilvikunum með Marteini til ~14:00 og vann síðann einn í þ
 
 ## 26.11.19
 
+### Sameiginlegt
 Vorum mættir kl. 9:00 í fund, settum markmið að klára stöðu- og klasaritið í dag og ef tími gefst að byrja að vinna í kröfulista til viðmóts.
+
+### Andrés
+*Text goes here*
+
+### Andrés Daníel
+*Text goes here*
+
+### Marteinn
+*Text goes here*
+
+### Sigvaldi
+*Text goes here*
+
+### Yngvi
+*Text goes here*
+
+
+
+
+
+
+
+# **Template**
+
+--------------------------------------------------------------------------------------------------------------------------
+
+## Date
+
+### Sameiginlegt
+*Text goes here*
+
+### Andrés
+*Text goes here*
+
+### Andrés Daníel
+*Text goes here*
+
+### Marteinn
+*Text goes here*
+
+### Sigvaldi
+*Text goes here*
+
+### Yngvi
+*Text goes here*
