@@ -10,7 +10,7 @@ og Sigvaldi gerði stöðurit.
 Andrés: 
 Tók fyrir notendahópagreiningu og fór heim um 15:00
 
-Andrés Daníel:
+Andrés Daníel: byrjaði á klasaritinu fór heim um 15:00, vann örlítið í klasariti eftir að ég kom heim
 
 Marteinn:
 Vann að notkunartilvikum með yngva til c.a 14:00 og fór heim um 15:00. 
