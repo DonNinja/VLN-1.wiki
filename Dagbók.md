@@ -45,12 +45,6 @@ Vorum mættir kl. 9:00 í fund, settum markmið að klára stöðu- og klasariti
 ### Yngvi
 *Text goes here*
 
-
-
-
-
-
-
 # **Template (copy & paste fyrir hvern nýjan dag)**
 
 --------------------------------------------------------------------------------------------------------------------------
@@ -74,3 +68,4 @@ Vorum mættir kl. 9:00 í fund, settum markmið að klára stöðu- og klasariti
 
 ### Yngvi
 *Text goes here*
+***
