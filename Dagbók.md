@@ -13,6 +13,7 @@ Andrés:
 Andrés Daníel:
 
 Marteinn:
+25.11.19: Vann að notkunartilvikum með yngva til c.a 14:00 og fór heim um 15:00. 
 
 Sigvaldi: 
 
