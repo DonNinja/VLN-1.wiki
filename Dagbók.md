@@ -51,7 +51,7 @@ Vorum mættir kl. 9:00 í fund, settum markmið að klára stöðu- og klasariti
 
 
 
-# **Template**
+# **Template (copy & paste fyrir hvern nýjan dag)**
 
 --------------------------------------------------------------------------------------------------------------------------
 
