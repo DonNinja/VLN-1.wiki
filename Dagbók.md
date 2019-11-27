@@ -43,7 +43,7 @@ Lítið um verkefni þar til rit eru búin, svo ég reyndi að aðstoða með ri
 Lagði svo heim rétt fyrir 16.
 
 ### Sigvaldi
-*Text goes here*
+Vann meira í stöðuriti til ca 15:30
 
 ### Yngvi
 Hélt áfram með notkunartilvikin, fór síðan í að gera wireframe þangað til farið var heim ~15:45.
