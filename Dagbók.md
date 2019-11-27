@@ -65,7 +65,7 @@ hélt áfram með klasaritið fékk input frá kennara og fékk betri hugmynd a�
 *Text goes here*
 
 ### Sigvaldi
-*Text goes here*
+Kláraði stöðurit með marteini. Gerðum happy paths með öllum notendaprófunum. Fór um 15:15
 
 ### Yngvi
 Yngvi var mættur 07:50 af því að hann kann ekki að vera stundvíslegur.
