@@ -45,6 +45,28 @@ hélt áfram með klasarit og breyti því með þriggja laga hönnun í huga f�
 ### Yngvi
 Hélt áfram með notkunartilvikin, fór síðan í að gera wireframe þangað til farið var heim ~15:45.
 
+***
+
+## 27.11.19
+
+### Sameiginlegt
+*Text goes here*
+
+### Andrés
+*Text goes here*
+
+### Andrés Daníel
+*Text goes here*
+
+### Marteinn
+*Text goes here*
+
+### Sigvaldi
+*Text goes here*
+
+### Yngvi
+Yngvi var mættur 07:50 af því að hann kann ekki að vera stundvíslegur.
+
 # **Template (copy & paste fyrir hvern nýjan dag)**
 
 ***
