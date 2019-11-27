@@ -1,4 +1,5 @@
-# Þetta er Dagbókin okkar.
+# Þetta er Dagbókin okkar
+> hver dagur skráður með dagsetningu, sameiginlegt er fundurinn sem við höfum um morguninn og síðan skrifaði hver okkar hvað við gerðum þann dag.
 
 ## 25.11.19
 
