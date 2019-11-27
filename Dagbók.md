@@ -39,7 +39,8 @@ Vorum mættir kl. 9:00 í fund, settum markmið að klára stöðu- og klasariti
 hélt áfram með klasarit og breyti því með þriggja laga hönnun í huga fór heim um 15:00
 
 ### Marteinn
-*Text goes here*
+Lítið um verkefni þar til rit eru búin, svo ég reyndi að aðstoða með ritin og fór yfir skjal í villuleit.
+Lagði svo heim rétt fyrir 16.
 
 ### Sigvaldi
 *Text goes here*
