@@ -23,7 +23,7 @@ Var að vinna í stöðuritum. Var til c.a. 15:30
 
 ### Yngvi
 Setti upp Git verkefnið og kom öllum meðlimum í verkefnið.
-Vann að notkunartilvikunum með Marteini til ~14:00 og vann síðann einn í þeim þar til lagt var af stað heim kl.16:00
+Vann að notkunartilvikunum með Marteini til ~14:00 og vann síðan einn í þeim þar til lagt var af stað heim kl.16:00
 
 ***
 
