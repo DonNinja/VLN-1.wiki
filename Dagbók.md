@@ -33,7 +33,7 @@ Vann að notkunartilvikunum með Marteini til ~14:00 og vann síðann einn í þ
 Vorum mættir kl. 9:00 í fund, settum markmið að klára stöðu- og klasaritið í dag og ef tími gefst að byrja að vinna í kröfulista til viðmóts.
 
 ### Andrés
-*Text goes here*
+Hélt áfram með notendagreiningu. Eftir fyrirlesturinn breytti ég henni smá skv punktum úr fyrirlestrinum. Fór heim um 15:30.
 
 ### Andrés Daníel
 hélt áfram með klasarit og breyti því með þriggja laga hönnun í huga fór heim um 15:00
