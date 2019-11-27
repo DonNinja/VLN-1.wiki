@@ -71,6 +71,7 @@ Kláraði stöðurit með marteini. Gerði happy paths með öllum notendaprófu
 Yngvi var mættur 07:50 af því að hann kann ekki að vera stundvíslegur.
 
 Kláraði notkunartilvikin og wireframe, kláraði handritið fyrir notendaprófanirnar og kláraði allar notkunarkröfurnar.
+Fór ~15:40
 
 # **Template (copy & paste fyrir hvern nýjan dag)**
 
