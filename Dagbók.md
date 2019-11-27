@@ -1,6 +1,7 @@
 # Þetta er Dagbókin okkar
-> hver dagur skráður með dagsetningu, sameiginlegt er fundurinn sem við höfum um morguninn og síðan skrifaði hver okkar hvað við gerðum þann dag.
-
+***
+> Formattið er svona: Fyrst kemur dagsetning, síðan er "Sameiginlegt" fundurinn sem við höldum þegar við hittumst allir um morguninn, síðan skrifar hver við sitt nafn hvað hann gerði um daginn og hvenær hann fór.
+***
 ## 25.11.19
 
 ### Sameiginlegt
