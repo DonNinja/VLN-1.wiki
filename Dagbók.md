@@ -53,7 +53,7 @@ Hélt áfram með notkunartilvikin, fór síðan í að gera wireframe þangað 
 ## 27.11.19
 
 ### Sameiginlegt
-*Text goes here*
+Vorum allir mættir í fund kl. 09:00. Ákváðum að Andrés Daníel skuli halda áfram í klasaritinu, Marteinn og Sigvaldi skuli vinna í stöðuritinu, Andrés vinni í notendaprófunum og Yngvi vinni áfram í wireframe og notkunartilvikunum, og fari síðan í eitthvað annað ef tími gefst.
 
 ### Andrés
 *Text goes here*
