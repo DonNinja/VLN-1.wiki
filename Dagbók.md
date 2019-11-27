@@ -59,7 +59,7 @@ Vorum allir mættir í fund kl. 09:00. Ákváðum að Andrés Daníel skuli hald
 Vann í notendaprófunum með Marteini. Tókum eitt prufuviðtal og búumst við að verða búnir með öll viðtölin á morgun. Aðstoðaði Sigvalda svo með eitt tilvik í "happy path".
 
 ### Andrés Daníel
-*Text goes here*
+hélt áfram með klasaritið fékk input frá kennara og fékk betri hugmynd að því hvernig svona rit á að líta út er vongóður um að klasaritið klárist á morgun, fór heim kl 4. 
 
 ### Marteinn
 *Text goes here*
