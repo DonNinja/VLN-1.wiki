@@ -70,6 +70,8 @@ Vorum allir mættir í fund kl. 09:00. Ákváðum að Andrés Daníel skuli hald
 ### Yngvi
 Yngvi var mættur 07:50 af því að hann kann ekki að vera stundvíslegur.
 
+Kláraði notkunartilvikin og wireframe, kláraði handritið fyrir notendaprófanirnar og kláraði allar notkunarkröfurnar.
+
 # **Template (copy & paste fyrir hvern nýjan dag)**
 
 ***
