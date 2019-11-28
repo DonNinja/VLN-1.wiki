@@ -73,6 +73,28 @@ Yngvi var mættur 07:50 af því að hann kann ekki að vera stundvíslegur.
 Kláraði notkunartilvikin og wireframe, kláraði handritið fyrir notendaprófanirnar og kláraði allar notkunarkröfurnar.
 Fór ~15:40
 
+***
+
+## 28.11.19
+
+### Sameiginlegt
+Vorum 4 mættir kl. 09:00, ákváðum víst að flest allt annað væri búið skyldum við taka prófanir í dag og síðan byrja á lokaorðum og inngangi skýrslunar, og mögulega endurhanna ef þörf er.
+
+### Andrés
+*Text goes here*
+
+### Andrés Daníel
+*Text goes here*
+
+### Marteinn
+*Text goes here*
+
+### Sigvaldi
+*Text goes here*
+
+### Yngvi
+*Text goes here*
+
 # **Template (copy & paste fyrir hvern nýjan dag)**
 
 ***
