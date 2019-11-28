@@ -82,7 +82,7 @@ Fór ~15:40
 Vorum 4 mættir kl. 09:00, ákváðum víst að flest allt annað væri búið skyldum við taka prófanir í dag og síðan byrja á lokaorðum og inngangi skýrslunar, og mögulega endurhanna ef þörf er.
 
 ### Andrés
-*Text goes here*
+Gerði notendaprófanir með Marteini, tókum allt efni saman tengt þeim og settum í skýrsluna. Fórum aðeins yfir inngang skýrslunnar og fór heim kl 3
 
 ### Andrés Daníel
 gerði notendaprófanir og setti niðutstöður inn í skýrsluna, fór heim kl 3
