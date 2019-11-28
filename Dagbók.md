@@ -56,7 +56,7 @@ Hélt áfram með notkunartilvikin, fór síðan í að gera wireframe þangað 
 Vorum allir mættir í fund kl. 09:00. Ákváðum að Andrés Daníel skuli halda áfram í klasaritinu, Marteinn og Sigvaldi skuli vinna í stöðuritinu, Andrés vinni í notendaprófunum og Yngvi vinni áfram í wireframe og notkunartilvikunum, og fari síðan í eitthvað annað ef tími gefst.
 
 ### Andrés
-Vann í notendaprófunum með Marteini. Tókum eitt prufuviðtal og búumst við að verða búnir með öll viðtölin á morgun. Aðstoðaði Sigvalda svo með eitt tilvik í "happy path".
+Vann í notendaprófunum með Marteini. Tókum eitt prufuviðtal og búumst við að verða búnir með öll viðtölin á morgun. Aðstoðaði Sigvalda svo með eitt tilvik í "happy path". Fór 15:30
 
 ### Andrés Daníel
 hélt áfram með klasaritið fékk input frá kennara og fékk betri hugmynd að því hvernig svona rit á að líta út er vongóður um að klasaritið klárist á morgun, fór heim kl 4. 
