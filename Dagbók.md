@@ -94,7 +94,7 @@ gerði notendaprófanir og setti niðutstöður inn í skýrsluna, fór heim kl 
 *Text goes here*
 
 ### Yngvi
-*Text goes here*
+Uppfærði wireframe eftir notendaprófanir, byrjaði á inngangi skýrslunnar og skrifaði viðtölin í skýrsluna. Fór heim um 15:00
 
 # **Template (copy & paste fyrir hvern nýjan dag)**
 
