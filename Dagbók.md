@@ -91,8 +91,7 @@ gerði notendaprófanir og setti niðutstöður inn í skýrsluna, fór heim kl 
 *Text goes here*
 
 ### Sigvaldi
-*Text goes here*
-
+Mætti kl 13:00 - Gerði notendaprófanir, lagfærði/bætti texta í skýrslu, fór heim um 16:30
 ### Yngvi
 Uppfærði wireframe eftir notendaprófanir, byrjaði á inngangi skýrslunnar og skrifaði viðtölin í skýrsluna. Fór heim um 15:00
 
