@@ -62,7 +62,8 @@ Vann í notendaprófunum með Marteini. Tókum eitt prufuviðtal og búumst við
 hélt áfram með klasaritið fékk input frá kennara og fékk betri hugmynd að því hvernig svona rit á að líta út er vongóður um að klasaritið klárist á morgun, fór heim kl 4. 
 
 ### Marteinn
-*Text goes here*
+Vann í notendaprófum með Andrési og við prufuðum að taka eitt prufuviðtal. Reyndi að aðstoða Sigvalda við stöðurit.
+Fór í vinnu í hádeginu.
 
 ### Sigvaldi
 Kláraði stöðurit með marteini. Gerði happy paths með öllum notendaprófunum. Fór um 15:15
