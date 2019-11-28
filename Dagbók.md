@@ -85,7 +85,7 @@ Vorum 4 mættir kl. 09:00, ákváðum víst að flest allt annað væri búið s
 *Text goes here*
 
 ### Andrés Daníel
-gerði notendaprófanir og setti niðutstöður inn í skýrsluna
+gerði notendaprófanir og setti niðutstöður inn í skýrsluna. 
 
 ### Marteinn
 *Text goes here*
