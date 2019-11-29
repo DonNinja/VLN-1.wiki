@@ -115,7 +115,7 @@ Uppfærði wireframe eftir notendaprófanir, byrjaði á inngangi skýrslunnar o
 *Text goes here*
 
 ### Yngvi
-*Text goes here*
+Vegna veikinda, var ég heima og gat lítið unnið.
 
 # **Template (copy & paste fyrir hvern nýjan dag)**
 
