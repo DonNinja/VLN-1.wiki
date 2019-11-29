@@ -95,6 +95,28 @@ Mætti kl 13:00 - Gerði notendaprófanir, lagfærði/bætti texta í skýrslu, 
 ### Yngvi
 Uppfærði wireframe eftir notendaprófanir, byrjaði á inngangi skýrslunnar og skrifaði viðtölin í skýrsluna. Fór heim um 15:00
 
+***
+
+## 29.11.19
+
+### Sameiginlegt
+*Text goes here*
+
+### Andrés
+*Text goes here*
+
+### Andrés Daníel
+*Text goes here*
+
+### Marteinn
+*Text goes here*
+
+### Sigvaldi
+*Text goes here*
+
+### Yngvi
+*Text goes here*
+
 # **Template (copy & paste fyrir hvern nýjan dag)**
 
 ***
