@@ -100,13 +100,13 @@ Uppfærði wireframe eftir notendaprófanir, byrjaði á inngangi skýrslunnar o
 ## 29.11.19
 
 ### Sameiginlegt
-*Text goes here*
+ákváðum að vera heima og vinna þaðan vegna þess að stærstu verkefnin voru búin einungis átti eftir að gera lokaorð
 
 ### Andrés
 Lítið eftir að gera þannig var heima í dag. Fínpússaði einn og einn hlut í skýrslu fyrir skilin.
 
 ### Andrés Daníel
-*Text goes here*
+fínpússaði og las yfir skýrslu heima. 
 
 ### Marteinn
 *Text goes here*
