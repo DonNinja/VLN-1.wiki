@@ -112,8 +112,7 @@ Uppfærði wireframe eftir notendaprófanir, byrjaði á inngangi skýrslunnar o
 *Text goes here*
 
 ### Sigvaldi
-*Text goes here*
-
+Kom ekki í skóla heldur vann heimafrá. Kláraði lokaorð í skýrslu.
 ### Yngvi
 Vegna veikinda, var ég heima og gat lítið unnið.
 Náði samt að leggja lokaorð í skýrsluna og skila henni.
