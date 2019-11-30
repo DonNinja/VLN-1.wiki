@@ -103,7 +103,7 @@ Uppfærði wireframe eftir notendaprófanir, byrjaði á inngangi skýrslunnar o
 *Text goes here*
 
 ### Andrés
-Lítið eftir að gera þannig vorum heima í dag. Fínpússuðum skýrslu og skiluðum.
+Lítið eftir að gera þannig var heima í dag. Fínpússaði einn og einn hlut í skýrslu fyrir skilin.
 
 ### Andrés Daníel
 *Text goes here*
