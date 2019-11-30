@@ -103,7 +103,7 @@ Uppfærði wireframe eftir notendaprófanir, byrjaði á inngangi skýrslunnar o
 *Text goes here*
 
 ### Andrés
-*Text goes here*
+Lítið eftir að gera þannig vorum heima í dag. Fínpússuðum skýrslu og skiluðum.
 
 ### Andrés Daníel
 *Text goes here*
