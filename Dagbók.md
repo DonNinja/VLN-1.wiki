@@ -134,7 +134,9 @@ setti upp nokkur möguleg föll í word skjalið, svo eftir hádegi ræddum við
 Hélt áfram þar sem Yngvi hætti og útfærði valkassa fyrir forritið
 
 ### Sigvaldi
-*Text goes here*
+Mætti 12:00, fór aðeins í möguleika á færslum um hvernig show föllin myndu líta út.
+Bjó til check fall sem má skoða hvort við séum sáttir með.
+Fór um 19:30
 
 ### Yngvi
 Yngvi var mættur kl. 08:15
