@@ -122,7 +122,7 @@ Náði samt að leggja lokaorð í skýrsluna og skila henni.
 ## 02.12.2019
 
 ### Sameiginlegt
-*Text goes here*
+Við vorum 3 mættir kl. 08:45 (Andrés, Andrés Daníel og Yngvi), vegna þess við vissum ekki hvernig gögnin myndu líta út, vorum við smá lost til að byrja með.
 
 ### Andrés
 *Text goes here*
