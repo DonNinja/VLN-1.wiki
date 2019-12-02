@@ -139,6 +139,7 @@ setti upp nokkur möguleg föll í word skjalið, svo eftir hádegi ræddum við
 ### Yngvi
 Yngvi var mættur kl. 08:15
 Bjó til display fall sem býr til kassa í kringum hvern valkassa.
+Byrjaði að setja upp valkassana fyrir forritið. Var farinn kl. 17:00
 
 # **Template (copy & paste fyrir hvern nýjan dag)**
 
