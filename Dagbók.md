@@ -88,7 +88,7 @@ Gerði notendaprófanir með Marteini, tókum allt efni saman tengt þeim og set
 gerði notendaprófanir og setti niðutstöður inn í skýrsluna, fór heim kl 3
 
 ### Marteinn
-*Text goes here*
+Gerði Notendaprófanir með Andrési og vann úr gögnum.
 
 ### Sigvaldi
 Mætti kl 13:00 - Gerði notendaprófanir, lagfærði/bætti texta í skýrslu, fór heim um 16:30
@@ -109,7 +109,7 @@ Lítið eftir að gera þannig var heima í dag. Fínpússaði einn og einn hlut
 fínpússaði og las yfir skýrslu heima. 
 
 ### Marteinn
-*Text goes here*
+Var heima og gerði ekkert.
 
 ### Sigvaldi
 Kom ekki í skóla heldur vann heimafrá. Kláraði lokaorð í skýrslu.
@@ -131,7 +131,7 @@ Við vorum 3 mættir kl. 08:45 (Andrés, Andrés Daníel og Yngvi), vegna þess 
 setti upp nokkur möguleg föll í word skjalið, svo eftir hádegi ræddum við næstu skref og úrfærslu á hugbúnaðinum
 
 ### Marteinn
-*Text goes here*
+Hélt áfram þar sem Yngvi hætti og útfærði valkassa fyrir forritið
 
 ### Sigvaldi
 *Text goes here*
