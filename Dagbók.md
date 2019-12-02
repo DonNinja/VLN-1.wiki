@@ -128,7 +128,7 @@ Við vorum 3 mættir kl. 08:45 (Andrés, Andrés Daníel og Yngvi), vegna þess 
 *Text goes here*
 
 ### Andrés Daníel
-*Text goes here*
+setti upp nokkur möguleg föll í word skjalið, svo eftir hádegi ræddum við næstu skref og úrfærslu á hugbúnaðinum
 
 ### Marteinn
 *Text goes here*
