@@ -138,6 +138,7 @@ Við vorum 3 mættir kl. 08:45 (Andrés, Andrés Daníel og Yngvi), vegna þess 
 
 ### Yngvi
 Yngvi var mættur kl. 08:15
+Bjó til display fall sem býr til kassa í kringum hvern valkassa.
 
 # **Template (copy & paste fyrir hvern nýjan dag)**
 
