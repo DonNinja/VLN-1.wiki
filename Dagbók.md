@@ -117,6 +117,28 @@ Kom ekki í skóla heldur vann heimafrá. Kláraði lokaorð í skýrslu.
 Vegna veikinda, var ég heima og gat lítið unnið.
 Náði samt að leggja lokaorð í skýrsluna og skila henni.
 
+***
+
+## 02.12.2019
+
+### Sameiginlegt
+*Text goes here*
+
+### Andrés
+*Text goes here*
+
+### Andrés Daníel
+*Text goes here*
+
+### Marteinn
+*Text goes here*
+
+### Sigvaldi
+*Text goes here*
+
+### Yngvi
+*Text goes here*
+
 # **Template (copy & paste fyrir hvern nýjan dag)**
 
 ***
