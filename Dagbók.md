@@ -137,7 +137,7 @@ Náði samt að leggja lokaorð í skýrsluna og skila henni.
 *Text goes here*
 
 ### Yngvi
-*Text goes here*
+Yngvi var mættur kl. 08:15
 
 # **Template (copy & paste fyrir hvern nýjan dag)**
 
