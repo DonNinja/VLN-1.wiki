@@ -125,7 +125,7 @@ Náði samt að leggja lokaorð í skýrsluna og skila henni.
 Við vorum 3 mættir kl. 08:45 (Andrés, Andrés Daníel og Yngvi), vegna þess við vissum ekki hvernig gögnin myndu líta út, vorum við smá lost til að byrja með. Ákváðum að byrja að skrifa upp hugsanleg föll sem gætu verið í forritinu.
 
 ### Andrés
-*Text goes here*
+Fórum stuttlega gegnum möguleg föll. Græjuðum git og bjó svo til einhver föll. Hvort það muni koma til með að vera notað er önnur saga.
 
 ### Andrés Daníel
 setti upp nokkur möguleg föll í word skjalið, svo eftir hádegi ræddum við næstu skref og úrfærslu á hugbúnaðinum
