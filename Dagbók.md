@@ -2,7 +2,7 @@
 ***
 > Formattið er svona: Fyrst kemur dagsetning, síðan er "Sameiginlegt" fundurinn sem við höldum þegar við hittumst allir um morguninn, síðan skrifar hver við sitt nafn hvað hann gerði þann dag og hvenær hann fór.
 ***
-## 25.11.19
+## 25.11.2019
 
 ### Sameiginlegt
 Mættir kl.9. Notkunartilvik, klasarit, stöðurit, og notendahópagreining var skipt á milli hópmeðlima 
@@ -27,7 +27,7 @@ Vann að notkunartilvikunum með Marteini til ~14:00 og vann síðan einn í þe
 
 ***
 
-## 26.11.19
+## 26.11.2019
 
 ### Sameiginlegt
 Vorum mættir kl. 9:00 í fund, settum markmið að klára stöðu- og klasaritið í dag og ef tími gefst að byrja að vinna í kröfulista til viðmóts.
@@ -50,7 +50,7 @@ Hélt áfram með notkunartilvikin, fór síðan í að gera wireframe þangað 
 
 ***
 
-## 27.11.19
+## 27.11.2019
 
 ### Sameiginlegt
 Vorum allir mættir í fund kl. 09:00. Ákváðum að Andrés Daníel skuli halda áfram í klasaritinu, Marteinn og Sigvaldi skuli vinna í stöðuritinu, Andrés vinni í notendaprófunum og Yngvi vinni áfram í wireframe og notkunartilvikunum, og fari síðan í eitthvað annað ef tími gefst.
@@ -76,7 +76,7 @@ Fór ~15:40
 
 ***
 
-## 28.11.19
+## 28.11.2019
 
 ### Sameiginlegt
 Vorum 4 mættir kl. 09:00, ákváðum víst að flest allt annað væri búið skyldum við taka prófanir í dag og síðan byrja á lokaorðum og inngangi skýrslunar, og mögulega endurhanna ef þörf er.
@@ -92,12 +92,13 @@ Gerði Notendaprófanir með Andrési og vann úr gögnum.
 
 ### Sigvaldi
 Mætti kl 13:00 - Gerði notendaprófanir, lagfærði/bætti texta í skýrslu, fór heim um 16:30
+
 ### Yngvi
 Uppfærði wireframe eftir notendaprófanir, byrjaði á inngangi skýrslunnar og skrifaði viðtölin í skýrsluna. Fór heim um 15:00
 
 ***
 
-## 29.11.19
+## 29.11.2019
 
 ### Sameiginlegt
 ákváðum að vera heima og vinna þaðan vegna þess að stærstu verkefnin voru búin einungis átti eftir að gera lokaorð
@@ -142,6 +143,28 @@ Fór um 19:30
 Yngvi var mættur kl. 08:15
 Bjó til display fall sem býr til kassa í kringum hvern valkassa.
 Byrjaði að setja upp valkassana fyrir forritið. Var farinn kl. 17:00
+
+***
+
+## 03.12.2019
+
+### Sameiginlegt
+*Text goes here*
+
+### Andrés
+*Text goes here*
+
+### Andrés Daníel
+*Text goes here*
+
+### Marteinn
+*Text goes here*
+
+### Sigvaldi
+*Text goes here*
+
+### Yngvi
+Yngvi var mættur ~18:20
 
 # **Template (copy & paste fyrir hvern nýjan dag)**
 
