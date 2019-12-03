@@ -149,10 +149,10 @@ Byrjaði að setja upp valkassana fyrir forritið. Var farinn kl. 17:00
 ## 03.12.2019
 
 ### Sameiginlegt
-*Text goes here*
+Vorum allir mættir kl.09:00, ákváðum að halda áfram með það sem við byrjuðum á daginn áður.
 
 ### Andrés
-*Text goes here*
+*Text goes ,here*
 
 ### Andrés Daníel
 *Text goes here*
@@ -164,7 +164,7 @@ Byrjaði að setja upp valkassana fyrir forritið. Var farinn kl. 17:00
 *Text goes here*
 
 ### Yngvi
-Yngvi var mættur ~18:20
+Yngvi var mættur ~8:20
 
 # **Template (copy & paste fyrir hvern nýjan dag)**
 
