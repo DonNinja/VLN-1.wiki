@@ -172,7 +172,7 @@ Vann í UI þangað til ég fór, kl.~15:30
 ## 04.12.2019
 
 ### Sameiginlegt
-*Text goes here*
+Við ákváðum ekkert sérstakt, ætluðum bara að vinna í einhverju (slæm hefð, en ekkert hægt að gera í því kl. 14:38)
 
 ### Andrés
 *Text goes here*
