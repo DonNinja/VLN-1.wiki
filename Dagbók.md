@@ -167,6 +167,28 @@ Vorum allir mættir kl.09:00, ákváðum að halda áfram með það sem við by
 Yngvi var mættur ~8:20
 Vann í UI þangað til ég fór, kl.~15:30
 
+***
+
+## 04.12.2019
+
+### Sameiginlegt
+*Text goes here*
+
+### Andrés
+*Text goes here*
+
+### Andrés Daníel
+*Text goes here*
+
+### Marteinn
+*Text goes here*
+
+### Sigvaldi
+*Text goes here*
+
+### Yngvi
+*Text goes here*
+
 # **Template (copy & paste fyrir hvern nýjan dag)**
 
 ***
