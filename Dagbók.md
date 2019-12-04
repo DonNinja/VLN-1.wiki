@@ -161,7 +161,7 @@ gerði byrjunarkóða að hugsanlegum data layer kom upplýsingum úr csv í cla
 *Text goes here*
 
 ### Sigvaldi
-*Text goes here*
+Mætti um 9 gerði mögulega föll og til notkunar. Var til 15:30
 
 ### Yngvi
 Yngvi var mættur ~8:20
@@ -184,7 +184,7 @@ lagði lokahönd á data layer og andrés gerði kóða sem skrifar niður í sk
 *Text goes here*
 
 ### Sigvaldi
-*Text goes here*
+Mætti 8:30 - Hélt áfram að vinna að föllum og klösum sem villu checka input
 
 ### Yngvi
 Vann meira í UI layerinu, bjó til alla layers, setti öll layer files í layer folders og kom upp tengingu á milli layer-a, fór 15:42.
