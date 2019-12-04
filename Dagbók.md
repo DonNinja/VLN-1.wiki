@@ -155,7 +155,7 @@ Vorum allir mættir kl.09:00, ákváðum að halda áfram með það sem við by
 *Text goes ,here*
 
 ### Andrés Daníel
-*Text goes here*
+gerði byrjunarkóða að hugsanlegum data layer kom upplýsingum úr csv í clasa fyrir employee planes og svo framvegis
 
 ### Marteinn
 *Text goes here*
