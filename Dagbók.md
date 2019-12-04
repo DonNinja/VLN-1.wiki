@@ -165,6 +165,7 @@ Vorum allir mættir kl.09:00, ákváðum að halda áfram með það sem við by
 
 ### Yngvi
 Yngvi var mættur ~8:20
+Vann í UI þangað til ég fór, kl.~15:30
 
 # **Template (copy & paste fyrir hvern nýjan dag)**
 
