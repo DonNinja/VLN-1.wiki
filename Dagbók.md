@@ -187,7 +187,7 @@ lagði lokahönd á data layer og andrés gerði kóða sem skrifar niður í sk
 *Text goes here*
 
 ### Yngvi
-*Text goes here*
+Vann meira í UI layerinu, bjó til alla layers, setti öll layer files í layer folders og kom upp tengingu á milli layer-a, fór 15:42.
 
 # **Template (copy & paste fyrir hvern nýjan dag)**
 
