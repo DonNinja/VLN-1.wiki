@@ -178,7 +178,7 @@ Vann í UI þangað til ég fór, kl.~15:30
 *Text goes here*
 
 ### Andrés Daníel
-*Text goes here*
+lagði lokahönd á data layer og andrés gerði kóða sem skrifar niður í skrárnar sem við ætlum að sameina við data layerið mitt þegar kemur að því að setja allann kóðann samann og láta hann virka
 
 ### Marteinn
 *Text goes here*
