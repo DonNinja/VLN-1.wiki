@@ -194,7 +194,7 @@ Vann meira í UI layerinu, bjó til alla layers, setti öll layer files í layer
 ## 05.12.2019
 
 ### Sameiginlegt
-*Text goes here*
+Við ákváðum ekkert.
 
 ### Andrés
 *Text goes here*
