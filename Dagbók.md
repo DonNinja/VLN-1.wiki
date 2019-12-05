@@ -200,7 +200,7 @@ Við ákváðum ekkert.
 *Text goes here*
 
 ### Andrés Daníel
-*Text goes here*
+vann heima í Logic layer að fá gögn frá data layer og breyta þeim eftir því sem UI bað um
 
 ### Marteinn
 *Text goes here*
