@@ -189,6 +189,28 @@ Mætti 8:30 - Hélt áfram að vinna að föllum og klösum sem villu checka inp
 ### Yngvi
 Vann meira í UI layerinu, bjó til alla layers, setti öll layer files í layer folders og kom upp tengingu á milli layer-a, fór 15:42.
 
+***
+
+## 05.12.2019
+
+### Sameiginlegt
+*Text goes here*
+
+### Andrés
+*Text goes here*
+
+### Andrés Daníel
+*Text goes here*
+
+### Marteinn
+*Text goes here*
+
+### Sigvaldi
+*Text goes here*
+
+### Yngvi
+*Text goes here*
+
 # **Template (copy & paste fyrir hvern nýjan dag)**
 
 ***
