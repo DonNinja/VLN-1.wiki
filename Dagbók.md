@@ -209,7 +209,7 @@ Vann meira í UI layerinu, bjó til alla layers, setti öll layer files í layer
 *Text goes here*
 
 ### Yngvi
-*Text goes here*
+Var mættur ~08:05.
 
 # **Template (copy & paste fyrir hvern nýjan dag)**
 
