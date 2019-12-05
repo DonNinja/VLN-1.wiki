@@ -152,7 +152,7 @@ Byrjaði að setja upp valkassana fyrir forritið. Var farinn kl. 17:00
 Vorum allir mættir kl.09:00, ákváðum að halda áfram með það sem við byrjuðum á daginn áður.
 
 ### Andrés
-*Text goes ,here*
+Skoðaði hvernig er best að vinna með csv skjöl. Byrjaði aðeins að fikta með þau function. Þurfti að fara heim í hádeginu.
 
 ### Andrés Daníel
 gerði byrjunarkóða að hugsanlegum data layer kom upplýsingum úr csv í clasa fyrir employee planes og svo framvegis
@@ -175,7 +175,7 @@ Vann í UI þangað til ég fór, kl.~15:30
 Við ákváðum ekkert sérstakt, ætluðum bara að vinna í einhverju (slæm hefð, en ekkert hægt að gera í því kl. 14:38)
 
 ### Andrés
-*Text goes here*
+Gerði kóða tengdan csv skrám, þá til dæmis að bæta við nýjum texta í skrárnar. Vann svo aðeins að villuchecki fyrir inputið. Fór heim um 15:30
 
 ### Andrés Daníel
 lagði lokahönd á data layer og andrés gerði kóða sem skrifar niður í skrárnar sem við ætlum að sameina við data layerið mitt þegar kemur að því að setja allann kóðann samann og láta hann virka
