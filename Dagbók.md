@@ -210,6 +210,7 @@ Við ákváðum ekkert.
 
 ### Yngvi
 Var mættur ~08:05.
+Vann í UI layer allan daginn og fór heim um 15:30.
 
 # **Template (copy & paste fyrir hvern nýjan dag)**
 
