@@ -217,7 +217,7 @@ Vann í UI layer allan daginn og fór heim um 15:30.
 ## 06.12.2019
 
 ### Sameiginlegt
-*Text goes here*
+Við vorum ekki með fund, enda vantaði 2 hópmeðlima.
 
 ### Andrés
 *Text goes here*
