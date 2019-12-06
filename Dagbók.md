@@ -232,7 +232,8 @@ Við vorum ekki með fund, enda vantaði 2 hópmeðlima.
 *Text goes here*
 
 ### Yngvi
-*Text goes here*
+Var kominn kl.~08:15
+Vann í að gera input fyrir helling af hlutum, fór ~14:10
 
 # **Template (copy & paste fyrir hvern nýjan dag)**
 
