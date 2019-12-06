@@ -197,7 +197,7 @@ Vann meira í UI layerinu, bjó til alla layers, setti öll layer files í layer
 Við ákváðum ekkert.
 
 ### Andrés
-*Text goes here*
+Hélt aðeins áfram með kóða tengdan csv skrám. Græjaði svo input check sem kemur í veg fyrir að það sé hægt að skrá flugvélar með duplicate insignia
 
 ### Andrés Daníel
 vann heima í Logic layer að fá gögn frá data layer og breyta þeim eftir því sem UI bað um
@@ -220,7 +220,7 @@ Vann í UI layer allan daginn og fór heim um 15:30.
 Við vorum ekki með fund, enda vantaði 2 hópmeðlima.
 
 ### Andrés
-*Text goes here*
+Mætti kl 8:30, kom litlu sem engu í verk þar sem ég veiktist í maga og fór heim aftur með ælupest um 10 leytið
 
 ### Andrés Daníel
 *Text goes here*
