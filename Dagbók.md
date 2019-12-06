@@ -212,6 +212,28 @@ vann heima í Logic layer að fá gögn frá data layer og breyta þeim eftir þ
 Var mættur ~08:05.
 Vann í UI layer allan daginn og fór heim um 15:30.
 
+***
+
+## 06.12.2019
+
+### Sameiginlegt
+*Text goes here*
+
+### Andrés
+*Text goes here*
+
+### Andrés Daníel
+*Text goes here*
+
+### Marteinn
+*Text goes here*
+
+### Sigvaldi
+*Text goes here*
+
+### Yngvi
+*Text goes here*
+
 # **Template (copy & paste fyrir hvern nýjan dag)**
 
 ***
