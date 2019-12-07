@@ -223,7 +223,7 @@ Við vorum ekki með fund, enda vantaði 2 hópmeðlima.
 Mætti kl 8:30, kom litlu sem engu í verk þar sem ég veiktist í maga og fór heim aftur með ælupest um 10 leytið
 
 ### Andrés Daníel
-*Text goes here*
+kom litlu sem engu í verk, nýti helgina í að halda áfram með logic layer 
 
 ### Marteinn
 *Text goes here*
