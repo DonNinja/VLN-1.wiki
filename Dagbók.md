@@ -217,7 +217,7 @@ Vann í UI layer allan daginn og fór heim um 15:30.
 ## 06.12.2019
 
 ### Sameiginlegt
-Við vorum ekki með fund, enda vantaði 2 hópmeðlima.
+Við vorum ekki með fund, enda vantaði 2 hópmeðlimi.
 
 ### Andrés
 Mætti kl 8:30, kom litlu sem engu í verk þar sem ég veiktist í maga og fór heim aftur með ælupest um 10 leytið
