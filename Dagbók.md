@@ -255,7 +255,7 @@ Vann í að gera input fyrir helling af hlutum, fór ~14:10
 Mætti 9:00 - Vann að input checkum enn frekar
 
 ### Yngvi
-Var mættur ~08:25
+Var mættur ~08:25, vann í að gera show all x. Fór ~16:45.
 
 # **Template (copy & paste fyrir hvern nýjan dag)**
 
