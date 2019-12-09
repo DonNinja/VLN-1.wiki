@@ -229,7 +229,7 @@ kom litlu sem engu í verk, nýti helgina í að halda áfram með logic layer
 *Text goes here*
 
 ### Sigvaldi
-*Text goes here*
+Kom ekki í dag vegna veikinda
 
 ### Yngvi
 Var kominn kl.~08:15
@@ -252,7 +252,7 @@ Vann í að gera input fyrir helling af hlutum, fór ~14:10
 *Text goes here*
 
 ### Sigvaldi
-*Text goes here*
+Mætti 9:00 - Vann að input checkum enn frekar
 
 ### Yngvi
 Var mættur ~08:25
