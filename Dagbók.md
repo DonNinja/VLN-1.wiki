@@ -235,6 +235,28 @@ kom litlu sem engu í verk, nýti helgina í að halda áfram með logic layer
 Var kominn kl.~08:15
 Vann í að gera input fyrir helling af hlutum, fór ~14:10
 
+***
+
+## 09.12.2019
+
+### Sameiginlegt
+*Text goes here*
+
+### Andrés
+*Text goes here*
+
+### Andrés Daníel
+*Text goes here*
+
+### Marteinn
+*Text goes here*
+
+### Sigvaldi
+*Text goes here*
+
+### Yngvi
+*Text goes here*
+
 # **Template (copy & paste fyrir hvern nýjan dag)**
 
 ***
