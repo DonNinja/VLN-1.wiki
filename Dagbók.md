@@ -255,7 +255,7 @@ Vann í að gera input fyrir helling af hlutum, fór ~14:10
 *Text goes here*
 
 ### Yngvi
-*Text goes here*
+Var mættur ~08:25
 
 # **Template (copy & paste fyrir hvern nýjan dag)**
 
