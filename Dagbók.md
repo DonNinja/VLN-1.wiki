@@ -240,7 +240,7 @@ Vann í að gera input fyrir helling af hlutum, fór ~14:10
 ## 09.12.2019
 
 ### Sameiginlegt
-*Text goes here*
+Við tókum ekki fund, vorum bara að halda áfram í því sem við vorum byrjaðir í.
 
 ### Andrés
 *Text goes here*
@@ -255,7 +255,7 @@ Vann í að gera input fyrir helling af hlutum, fór ~14:10
 Mætti 9:00 - Vann að input checkum enn frekar
 
 ### Yngvi
-Var mættur ~08:25, vann í að gera show all x. Fór ~16:45.
+Var mættur ~08:25, vann í að gera show fyrir helling af hlutum. Fór ~16:45.
 
 # **Template (copy & paste fyrir hvern nýjan dag)**
 
