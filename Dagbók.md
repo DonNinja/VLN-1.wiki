@@ -257,6 +257,28 @@ Mætti 9:00 - Vann að input checkum enn frekar
 ### Yngvi
 Var mættur ~08:25, vann í að gera show fyrir helling af hlutum. Fór ~16:45.
 
+***
+
+## 10.12.2019
+
+### Sameiginlegt
+Við vorum mættir kl. 09:00 og ákváðum ekkert plan fyrir daginn, mundum bara segja hvað við værum að vinna í þannig við værum ekki að vinna tveir eða fleiri í því sama.
+
+### Andrés
+*Text goes here*
+
+### Andrés Daníel
+*Text goes here*
+
+### Marteinn
+*Text goes here*
+
+### Sigvaldi
+*Text goes here*
+
+### Yngvi
+Var mættur kl. 08:15 og vann í smá UI dóti, bjó til UIAPI og færði alla virkni í gegnum það, bjó til show gæja og edit gæja.
+
 # **Template (copy & paste fyrir hvern nýjan dag)**
 
 ***
