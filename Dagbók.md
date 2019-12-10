@@ -277,7 +277,7 @@ Við vorum mættir kl. 09:00 og ákváðum ekkert plan fyrir daginn, mundum bara
 *Text goes here*
 
 ### Yngvi
-Var mættur kl. 08:15 og vann í smá UI dóti, bjó til UIAPI og færði alla virkni í gegnum það, bjó til show gæja og edit gæja.
+Var mættur kl. 08:15 og vann í smá UI dóti, bjó til UIAPI og færði alla virkni í gegnum það, bjó til show gæja og edit gæja. Var farinn í kringum 12:30 vegna veðurspár, en hélt áfram að vinna smá þegar ég kom heim.
 
 # **Template (copy & paste fyrir hvern nýjan dag)**
 
