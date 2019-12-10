@@ -223,7 +223,7 @@ Við vorum ekki með fund, enda vantaði 2 hópmeðlimi.
 Mætti kl 8:30, kom litlu sem engu í verk þar sem ég veiktist í maga og fór heim aftur með ælupest um 10 leytið
 
 ### Andrés Daníel
-kom litlu sem engu í verk, nýti helgina í að halda áfram með logic layer 
+kom litlu sem engu í verk, nýti helgina í að halda áfram með logic layer
 
 ### Marteinn
 *Text goes here*
@@ -246,7 +246,7 @@ Við tókum ekki fund, vorum bara að halda áfram í því sem við vorum byrja
 *Text goes here*
 
 ### Andrés Daníel
-bætti við virkni sem skráir nýjann pilot í database og skráir flugfreyjur í database
+bætti við virkni sem skráir nýjann pilot í database og skráir flugfreyjur í database, fór kl 4
 
 ### Marteinn
 *Text goes here*
@@ -268,7 +268,7 @@ Við vorum mættir kl. 09:00 og ákváðum ekkert plan fyrir daginn, mundum bara
 *Text goes here*
 
 ### Andrés Daníel
-*Text goes here*
+bætti virkni í forritið sem gerir því kleift að edita starfsmenn,fór kl 12 heim og hélt áfram að útfæra virkni.
 
 ### Marteinn
 *Text goes here*
