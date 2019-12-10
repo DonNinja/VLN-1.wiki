@@ -246,7 +246,7 @@ Við tókum ekki fund, vorum bara að halda áfram í því sem við vorum byrja
 *Text goes here*
 
 ### Andrés Daníel
-*Text goes here*
+bætti við virkni sem skráir nýjann pilot í database og skráir flugfreyjur í database
 
 ### Marteinn
 *Text goes here*
