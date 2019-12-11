@@ -243,7 +243,7 @@ Vann í að gera input fyrir helling af hlutum, fór ~14:10
 Við tókum ekki fund, vorum bara að halda áfram í því sem við vorum byrjaðir í.
 
 ### Andrés
-*Text goes here*
+Mætti um morguninn en það var snögglega ljóst að ég var ennþá tæpur í maganum. Fór heim aftur um 10 leytið. Fiktaði aðeins með virknina að lista allar flugvélar
 
 ### Andrés Daníel
 bætti við virkni sem skráir nýjann pilot í database og skráir flugfreyjur í database, fór kl 4
