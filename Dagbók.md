@@ -158,7 +158,7 @@ Skoðaði hvernig er best að vinna með csv skjöl. Byrjaði aðeins að fikta 
 gerði byrjunarkóða að hugsanlegum data layer kom upplýsingum úr csv í clasa fyrir employee planes og svo framvegis
 
 ### Marteinn
-*Text goes here*
+Vann áfram með valkassa
 
 ### Sigvaldi
 Mætti um 9 gerði mögulega föll og til notkunar. Var til 15:30
@@ -181,7 +181,7 @@ Gerði kóða tengdan csv skrám, þá til dæmis að bæta við nýjum texta í
 lagði lokahönd á data layer og andrés gerði kóða sem skrifar niður í skrárnar sem við ætlum að sameina við data layerið mitt þegar kemur að því að setja allann kóðann samann og láta hann virka
 
 ### Marteinn
-*Text goes here*
+Gleymdi að skrifa í dagbók, og hef gleymt hvað ég gerði þennan dag.
 
 ### Sigvaldi
 Mætti 8:30 - Hélt áfram að vinna að föllum og klösum sem villu checka input
@@ -203,7 +203,7 @@ Hélt aðeins áfram með kóða tengdan csv skrám. Græjaði svo input check s
 vann heima í Logic layer að fá gögn frá data layer og breyta þeim eftir því sem UI bað um
 
 ### Marteinn
-*Text goes here*
+Gleymdi að skrifa í dagbók, og hef gleymt hvað ég gerði þennan dag.
 
 ### Sigvaldi
 *Text goes here*
@@ -226,7 +226,7 @@ Mætti kl 8:30, kom litlu sem engu í verk þar sem ég veiktist í maga og fór
 kom litlu sem engu í verk, nýti helgina í að halda áfram með logic layer
 
 ### Marteinn
-*Text goes here*
+Vann með Yngva fór í vinnu rétt fyrir 13
 
 ### Sigvaldi
 Kom ekki í dag vegna veikinda
@@ -249,7 +249,7 @@ Mætti um morguninn en það var snögglega ljóst að ég var ennþá tæpur í
 bætti við virkni sem skráir nýjann pilot í database og skráir flugfreyjur í database, fór kl 4
 
 ### Marteinn
-*Text goes here*
+Gleymdi að skrifa í dagbók, og hef gleymt hvað ég gerði þennan dag.
 
 ### Sigvaldi
 Mætti 9:00 - Vann að input checkum enn frekar
@@ -271,7 +271,7 @@ Við vorum mættir kl. 09:00 og ákváðum ekkert plan fyrir daginn, mundum bara
 bætti virkni í forritið sem gerir því kleift að edita starfsmenn,fór kl 12 heim og hélt áfram að útfæra virkni.
 
 ### Marteinn
-*Text goes here*
+Var heima vegna veikinda
 
 ### Sigvaldi
 *Text goes here*
