@@ -279,6 +279,28 @@ Var heima vegna veikinda
 ### Yngvi
 Var mættur kl. 08:15 og vann í smá UI dóti, bjó til UIAPI og færði alla virkni í gegnum það, bjó til show gæja og edit gæja. Var farinn í kringum 12:30 vegna veðurspár, en hélt áfram að vinna smá þegar ég kom heim.
 
+***
+
+## 10.12.2019
+
+### Sameiginlegt
+Við vorum mættir kl. 09:00.
+
+### Andrés
+*Text goes here*
+
+### Andrés Daníel
+*Text goes here*
+
+### Marteinn
+*Text goes here*
+
+### Sigvaldi
+*Text goes here*
+
+### Yngvi
+Var mættur ~08:20.
+
 # **Template (copy & paste fyrir hvern nýjan dag)**
 
 ***
