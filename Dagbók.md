@@ -310,7 +310,7 @@ Var mættur ~08:20. Vann í hinu og þessu, bætti við frekar mikilli virkni í
 Vorum mættir kl 8:30 og ákváðum að reyna klára A kröfur í dag og skila forritinu
 
 ### Andrés
-*Text goes here*
+Reyndi eitthvað að fikta sjálfur í að lista vinnuferðir, svo með Marteini en komumst loks áfram með Yngva. Fór heim um 17:30
 
 ### Andrés Daníel
 *Text goes here*
