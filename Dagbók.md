@@ -265,7 +265,7 @@ Var mættur ~08:25, vann í að gera show fyrir helling af hlutum. Fór ~16:45.
 Við vorum mættir kl. 09:00 og ákváðum ekkert plan fyrir daginn, mundum bara segja hvað við værum að vinna í þannig við værum ekki að vinna tveir eða fleiri í því sama.
 
 ### Andrés
-*Text goes here*
+Hélt áfram með flugvélar, vann aðeins með að lista þær allar og tjekk við að bæta við nýrri flugvél
 
 ### Andrés Daníel
 bætti virkni í forritið sem gerir því kleift að edita starfsmenn,fór kl 12 heim og hélt áfram að útfæra virkni.
