@@ -315,7 +315,7 @@ Vorum mættir kl 8:30 og ákváðum að reyna klára A kröfur í dag og skila f
 *Text goes here*
 
 ### Marteinn
-*Text goes here*
+Mættur 8:30 vann að því að lista vinnuferðir eftir viku með hjálp Yngva, og vann svo að editworktrip með yngva og seinna sigvalda. Fór heim um 19:30
 
 ### Sigvaldi
 *Text goes here*
