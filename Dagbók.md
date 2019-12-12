@@ -265,7 +265,7 @@ Var mættur ~08:25, vann í að gera show fyrir helling af hlutum. Fór ~16:45.
 Við vorum mættir kl. 09:00 og ákváðum ekkert plan fyrir daginn, mundum bara segja hvað við værum að vinna í þannig við værum ekki að vinna tveir eða fleiri í því sama.
 
 ### Andrés
-Hélt áfram með flugvélar, vann aðeins með að lista þær allar og tjekk við að bæta við nýrri flugvél
+Kláraði að láta lista allar flugvélar, fiktaði svo eitthvað við input check fyrir skráninguna
 
 ### Andrés Daníel
 bætti virkni í forritið sem gerir því kleift að edita starfsmenn,fór kl 12 heim og hélt áfram að útfæra virkni.
@@ -284,13 +284,13 @@ Var mættur kl. 08:15 og vann í smá UI dóti, bjó til UIAPI og færði alla v
 ## 11.12.2019
 
 ### Sameiginlegt
-mættum í morgun og ákváðum að reyna að klára allar A kröfurnar í dag. 
+Við vorum mættir kl. 09:00.
 
 ### Andrés
 *Text goes here*
 
 ### Andrés Daníel
-uppfærði klasaritið og setti það inn í skýrsluna, svo setti ég niður fallakalla path í forritinu til þess að skrá vinnuferðir 
+*Text goes here*
 
 ### Marteinn
 *Text goes here*
@@ -299,20 +299,20 @@ uppfærði klasaritið og setti það inn í skýrsluna, svo setti ég niður fa
 *Text goes here*
 
 ### Yngvi
-Var mættur ~08:15 og vann í hinu og þessu, bæti við frekar mikilli virkni og var farinn ~20:15
+Var mættur ~08:20. Vann í hinu og þessu, bætti við frekar mikilli virkni í kerfið og fór heim ~20:15
 
 ***
 
-## 12.12.2019
+## Date
 
 ### Sameiginlegt
-vorum mættir kl 8:30 og ákváðum að klára A kröfur í dag og skila forritinu 
+*Text goes here*
 
 ### Andrés
 *Text goes here*
 
 ### Andrés Daníel
-bætti við kóða sem skrifar niður vinnuferðir
+*Text goes here*
 
 ### Marteinn
 *Text goes here*
@@ -321,8 +321,7 @@ bætti við kóða sem skrifar niður vinnuferðir
 *Text goes here*
 
 ### Yngvi
-Var mættur ~11:30 vegna þreytu.
-
+*Text goes here*
 
 # **Template (copy & paste fyrir hvern nýjan dag)**
 
