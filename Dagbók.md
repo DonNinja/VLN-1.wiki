@@ -301,6 +301,29 @@ uppfærði klasaritið og setti það inn í skýrsluna, svo setti ég niður fa
 ### Yngvi
 *Text goes here*
 
+***
+
+## Date
+
+### Sameiginlegt
+vorum mættir kl 8:30 og ákváðum að klára A kröfur í dag og skila forritinu 
+
+### Andrés
+*Text goes here*
+
+### Andrés Daníel
+bætti við kóða sem skrifar niður vinnuferðir
+
+### Marteinn
+*Text goes here*
+
+### Sigvaldi
+*Text goes here*
+
+### Yngvi
+*Text goes here*
+
+
 # **Template (copy & paste fyrir hvern nýjan dag)**
 
 ***
