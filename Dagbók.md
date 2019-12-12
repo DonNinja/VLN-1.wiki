@@ -321,7 +321,7 @@ bætti við kóða sem skrifar niður vinnuferðir
 *Text goes here*
 
 ### Yngvi
-*Text goes here*
+Var mættur ~11:30 vegna þreytu.
 
 
 # **Template (copy & paste fyrir hvern nýjan dag)**
