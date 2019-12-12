@@ -303,7 +303,7 @@ Var mættur ~08:20. Vann í hinu og þessu, bætti við frekar mikilli virkni í
 
 ***
 
-## Date
+## 12.12.2019
 
 ### Sameiginlegt
 *Text goes here*
@@ -321,7 +321,7 @@ Var mættur ~08:20. Vann í hinu og þessu, bætti við frekar mikilli virkni í
 *Text goes here*
 
 ### Yngvi
-*Text goes here*
+Var mættur ~11:30 vegna þreytu, vann í hinu og þessu, betrumbætti suma hluti og fór heim ~18:00
 
 # **Template (copy & paste fyrir hvern nýjan dag)**
 
