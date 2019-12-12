@@ -265,7 +265,7 @@ Var mættur ~08:25, vann í að gera show fyrir helling af hlutum. Fór ~16:45.
 Við vorum mættir kl. 09:00 og ákváðum ekkert plan fyrir daginn, mundum bara segja hvað við værum að vinna í þannig við værum ekki að vinna tveir eða fleiri í því sama.
 
 ### Andrés
-Kláraði að láta lista allar flugvélar, fiktaði svo eitthvað við input check fyrir skráninguna
+*Text goes here*
 
 ### Andrés Daníel
 bætti virkni í forritið sem gerir því kleift að edita starfsmenn,fór kl 12 heim og hélt áfram að útfæra virkni.
@@ -284,13 +284,13 @@ Var mættur kl. 08:15 og vann í smá UI dóti, bjó til UIAPI og færði alla v
 ## 11.12.2019
 
 ### Sameiginlegt
-Við vorum mættir kl. 09:00.
+mættum í morgun og ákváðum að reyna að klára allar A kröfurnar í dag. 
 
 ### Andrés
 *Text goes here*
 
 ### Andrés Daníel
-*Text goes here*
+uppfærði klasaritið og setti það inn í skýrsluna, svo setti ég niður fallakalla path í forritinu til þess að skrá vinnuferðir 
 
 ### Marteinn
 *Text goes here*
@@ -299,7 +299,7 @@ Við vorum mættir kl. 09:00.
 *Text goes here*
 
 ### Yngvi
-Var mættur ~08:20. Vann í hinu og þessu, bætti við frekar mikilli virkni í kerfið og fór heim ~20:15
+*Text goes here*
 
 # **Template (copy & paste fyrir hvern nýjan dag)**
 
