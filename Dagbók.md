@@ -303,7 +303,7 @@ uppfærði klasaritið og setti það inn í skýrsluna, svo setti ég niður fa
 
 ***
 
-## Date
+## 12.12.2019
 
 ### Sameiginlegt
 vorum mættir kl 8:30 og ákváðum að klára A kröfur í dag og skila forritinu 
