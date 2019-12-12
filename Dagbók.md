@@ -306,7 +306,7 @@ Var mættur ~08:20. Vann í hinu og þessu, bætti við frekar mikilli virkni í
 ## 12.12.2019
 
 ### Sameiginlegt
-*Text goes here*
+Vorum mættir kl 8:30 og ákváðum að reyna klára A kröfur í dag og skila forritinu
 
 ### Andrés
 *Text goes here*
