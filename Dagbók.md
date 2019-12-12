@@ -287,7 +287,7 @@ Var mættur kl. 08:15 og vann í smá UI dóti, bjó til UIAPI og færði alla v
 Við vorum mættir kl. 09:00.
 
 ### Andrés
-*Text goes here*
+Reyndi mig eitthvað áfram með nokkrar einfaldar input check aðgerðir en fannst ég ekki hafa hæfnina í að fara mikið dýpra í kóðann án þess að vera með aðstoð frá Yngva eða Silla, fór um 16:00
 
 ### Andrés Daníel
 *Text goes here*
