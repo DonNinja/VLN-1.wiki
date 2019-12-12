@@ -281,7 +281,7 @@ Var mættur kl. 08:15 og vann í smá UI dóti, bjó til UIAPI og færði alla v
 
 ***
 
-## 10.12.2019
+## 11.12.2019
 
 ### Sameiginlegt
 Við vorum mættir kl. 09:00.
@@ -299,7 +299,7 @@ Við vorum mættir kl. 09:00.
 *Text goes here*
 
 ### Yngvi
-Var mættur ~08:20.
+Var mættur ~08:20. Vann í hinu og þessu, bætti við frekar mikilli virkni í kerfið og fór heim ~20:15
 
 # **Template (copy & paste fyrir hvern nýjan dag)**
 
