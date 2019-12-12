@@ -299,7 +299,7 @@ uppfærði klasaritið og setti það inn í skýrsluna, svo setti ég niður fa
 *Text goes here*
 
 ### Yngvi
-*Text goes here*
+Var mættur ~08:15 og vann í hinu og þessu, bæti við frekar mikilli virkni og var farinn ~20:15
 
 ***
 
