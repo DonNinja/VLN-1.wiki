@@ -294,7 +294,7 @@ Við vorum mættir kl. 09:00.
 
 ### Marteinn
 Svaf yfir mig og var mættur eitthvað um 10. Vann að því að sýna vinnuferðir fyrir valinn dag, fékk aðstoð frá Yngva.
-Lagaði einnig fallanöfn og kennitölur í crew.csv
+Lagaði einnig fallanöfn og kennitölur í crew.csv fór heim um 21:00
 
 ### Sigvaldi
 *Text goes here*
