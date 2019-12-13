@@ -344,6 +344,5 @@ kláraði að útfæra það að sýna alla starfsmenn eru eru að vinna/ekki a�
 Hélt áfram að work trips, gerði video fyrir virkni, fórum í skýrslu og athuguðum kröfur
 
 ### Yngvi
-Var að vinna í að klára forritið frá kl 01:00 um morgunn.
-
-
+Var að vinna í að klára forritið frá kl 01:00 um morgunn. Vann í helling af hlutum, mætti ekki í skólann því mér var að ganga ógeðslega vel einn. Lagaði add work trip, lagaði show employees working on day, kláraði edit work trip og margt annað tbh man ekki allt sem ég gerði, þar sem ég er búinn að vera vakandi í svona 20 tíma. Ég kláraði vinnuna mína ~17:30 og gerði þá sjálfs- og jafningjamat.
+Góða nótt og gangi þér vel að fara yfir þetta Gylfi.
