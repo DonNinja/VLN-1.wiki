@@ -324,11 +324,9 @@ Mættur 8:30 vann að því að lista vinnuferðir eftir viku með hjálp Yngva,
 ### Yngvi
 Var mættur ~11:30 vegna þreytu, vann í hinu og þessu, betrumbætti suma hluti og fór heim ~18:00
 
-# **Template (copy & paste fyrir hvern nýjan dag)**
-
 ***
 
-## Date
+## 13.12.2019
 
 ### Sameiginlegt
 *Text goes here*
