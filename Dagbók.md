@@ -344,4 +344,4 @@ Var mættur ~11:30 vegna þreytu, vann í hinu og þessu, betrumbætti suma hlut
 *Text goes here*
 
 ### Yngvi
-*Text goes here*
+Var að vinna í að klára forritið frá kl 01:00 um morgunn.
