@@ -290,7 +290,7 @@ Við vorum mættir kl. 09:00.
 Reyndi mig eitthvað áfram með nokkrar einfaldar input check aðgerðir en fannst ég ekki hafa hæfnina í að fara mikið dýpra í kóðann án þess að vera með aðstoð frá Yngva eða Silla, fór um 16:00
 
 ### Andrés Daníel
-*Text goes here*
+baetti vid alskonar smá virkni í forritið
 
 ### Marteinn
 Svaf yfir mig og var mættur eitthvað um 10. Vann að því að sýna vinnuferðir fyrir valinn dag, fékk aðstoð frá Yngva.
@@ -313,7 +313,7 @@ Vorum mættir kl 8:30 og ákváðum að reyna klára A kröfur í dag og skila f
 Reyndi eitthvað að fikta sjálfur í að lista vinnuferðir, svo með Marteini en komumst loks áfram með Yngva. Fór heim um 17:30
 
 ### Andrés Daníel
-*Text goes here*
+byrjaði á því að reyna að sýna starfsmenn sem eru ekki að vinna á ákveðnum degi. 
 
 ### Marteinn
 Mættur 8:30 vann að því að lista vinnuferðir eftir viku með hjálp Yngva, og vann svo að editworktrip með yngva og seinna sigvalda. Fór heim um 19:30
@@ -329,13 +329,13 @@ Var mættur ~11:30 vegna þreytu, vann í hinu og þessu, betrumbætti suma hlut
 ## 13.12.2019
 
 ### Sameiginlegt
-*Text goes here*
+vorum mættir kl 8:30 byrjuðum allir á því að finna okkur A kröfu til þess að klára svo að forritið yrði tilbúið fyrir skil. 
 
 ### Andrés
 *Text goes here*
 
 ### Andrés Daníel
-*Text goes here*
+kláraði að útfæra það að sýna alla starfsmenn eru eru að vinna/ekki að vinna á ákveðnum degi.
 
 ### Marteinn
 *Text goes here*
@@ -345,3 +345,5 @@ Var mættur ~11:30 vegna þreytu, vann í hinu og þessu, betrumbætti suma hlut
 
 ### Yngvi
 Var að vinna í að klára forritið frá kl 01:00 um morgunn.
+
+
