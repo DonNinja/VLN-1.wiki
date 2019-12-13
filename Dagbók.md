@@ -274,7 +274,7 @@ bætti virkni í forritið sem gerir því kleift að edita starfsmenn,fór kl 1
 Var heima vegna veikinda
 
 ### Sigvaldi
-*Text goes here*
+Pushaði inn checks minor tweaks á þau
 
 ### Yngvi
 Var mættur kl. 08:15 og vann í smá UI dóti, bjó til UIAPI og færði alla virkni í gegnum það, bjó til show gæja og edit gæja. Var farinn í kringum 12:30 vegna veðurspár, en hélt áfram að vinna smá þegar ég kom heim.
@@ -297,7 +297,7 @@ Svaf yfir mig og var mættur eitthvað um 10. Vann að því að sýna vinnufer�
 Lagaði einnig fallanöfn og kennitölur í crew.csv fór heim um 21:00
 
 ### Sigvaldi
-*Text goes here*
+Vann að implementa checks þar sem við átti
 
 ### Yngvi
 Var mættur ~08:20. Vann í hinu og þessu, bætti við frekar mikilli virkni í kerfið og fór heim ~20:15
@@ -319,7 +319,7 @@ byrjaði á því að reyna að sýna starfsmenn sem eru ekki að vinna á ákve
 Mættur 8:30 vann að því að lista vinnuferðir eftir viku með hjálp Yngva, og vann svo að editworktrip með yngva og seinna sigvalda. Fór heim um 19:30
 
 ### Sigvaldi
-*Text goes here*
+Vann að edita work trip minor tweaks á hinu á þessu
 
 ### Yngvi
 Var mættur ~11:30 vegna þreytu, vann í hinu og þessu, betrumbætti suma hluti og fór heim ~18:00
@@ -341,7 +341,7 @@ kláraði að útfæra það að sýna alla starfsmenn eru eru að vinna/ekki a�
 *Text goes here*
 
 ### Sigvaldi
-*Text goes here*
+Hélt áfram að work trips, gerði video fyrir virkni, fórum í skýrslu og athuguðum kröfur
 
 ### Yngvi
 Var að vinna í að klára forritið frá kl 01:00 um morgunn.
